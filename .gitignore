@@ -1,0 +1,23 @@
+# local-only
+.claude/
+.env
+.env.*
+
+# os
+.DS_Store
+
+# deps
+node_modules/
+
+# next build / cache
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+
+# logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

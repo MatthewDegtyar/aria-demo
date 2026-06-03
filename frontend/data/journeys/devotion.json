@@ -1,0 +1,89 @@
+{
+  "slug": "devotion",
+  "number": "01",
+  "title": "Devotion",
+  "subtitle": "To be seen the way you've only been seen in books.",
+  "description": "Mostly opening up. Reflection is gentle witnessing — being watched, being a privilege to know.",
+  "accent": "rose",
+  "base": [150, 28, 58],
+  "drift": [[230, 160, 180], [196, 130, 150]],
+  "duration": "~30 min",
+  "scope": "Positive only — witnessing and devotion. No friction, no negotiation, no 'what I wish were different.' That tier waits for clinical expertise on the team.",
+  "voiceCheck": "Dry, warm, plain, unhurried. Short lines. No instructional or DIY tone, no tidy AI-essay cadence, never mystical, never wellness-app. Reads cleanly on a TV from across a room. The depth comes from the two people; the product is just the quiet room.",
+  "phases": [
+    {
+      "kind": "threshold",
+      "body": [
+        "For the next half hour there's one rule: stop managing how this sounds.",
+        "Say the real thing, even if it lands clumsy, or too quiet, or far past what you meant to admit.",
+        "They're not going anywhere. Hold their eyes while you do it."
+      ],
+      "advanceLabel": "Begin →"
+    },
+    {
+      "kind": "question",
+      "movement": "open-up",
+      "tier": 1,
+      "tierLabel": "warm-up",
+      "position": "1 of 3",
+      "question": "Pick it in your head first: one tiny thing they do that they'd never guess you clock every single time.",
+      "helper": "Lock it in. Now say out loud what you bet they'd name about you. Both of you guess before either of you tells. Then trade the real answers.",
+      "advanceLabel": "Continue →"
+    },
+    {
+      "kind": "question",
+      "movement": "open-up",
+      "tier": 2,
+      "tierLabel": "getting to know",
+      "position": "2 of 3",
+      "question": "Rewind to before you'd ever actually loved anyone. Back then, what did you imagine it would feel like to be somebody's person?",
+      "helper": "Don't sand it down or make it wise. Hand them the version your younger self was sure of.",
+      "advanceLabel": "Continue →"
+    },
+    {
+      "kind": "question",
+      "movement": "open-up",
+      "tier": 3,
+      "tierLabel": "lightly toward values",
+      "position": "3 of 3",
+      "question": "Find a moment with them when something big rose up in you and you pushed it back down.",
+      "helper": "The good kind of big. Name the feeling, and name what made you keep your mouth shut in the second it was happening.",
+      "advanceLabel": "Continue →"
+    },
+    {
+      "kind": "turn",
+      "body": [
+        "Stop going back and forth.",
+        "From here you alternate, and whoever isn't speaking does one thing only: take it.",
+        "No 'you too,' no looking away, no joke to break the heat. Let it reach you and stay sitting in it."
+      ],
+      "advanceLabel": "Continue →"
+    },
+    {
+      "kind": "question",
+      "movement": "reflection",
+      "tierLabel": "witnessing",
+      "position": "1 of 2",
+      "question": "There was a time you watched them do something completely unremarkable and couldn't pull your eyes off them.",
+      "helper": "Go find it. Now set them back inside it — where you were, what their hands were doing, what it did to your chest. Tell it so well they get to see themselves the way you saw them.",
+      "advanceLabel": "Continue →"
+    },
+    {
+      "kind": "question",
+      "movement": "reflection",
+      "tierLabel": "witnessing into devotion",
+      "position": "2 of 2",
+      "question": "Tell them where you already see, alive in who they are, the exact thing they hoped being loved would feel like.",
+      "helper": "And the moment you quietly decided you'd be the one to make good on it. Not what they give you. Who they are — and that you picked them on purpose.",
+      "advanceLabel": "Continue →"
+    },
+    {
+      "kind": "comedown",
+      "body": [
+        "That's the first stop.",
+        "The evening's still out there. Go back to it slowly."
+      ],
+      "advanceLabel": "Close"
+    }
+  ]
+}
